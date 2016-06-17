@@ -14,7 +14,9 @@ https://nodejs.org/en/
 
 2)from project location in the command prompt, install all the dependent js libraries 
 npm install
-
+------------------------
+### Install ng2-bootstrap libraries
+1) npm install --save ng2-bootstrap
 ----------
 
 ### Install Sublime editor
@@ -41,4 +43,6 @@ npm start
 
 2)launch 
 http://localhost:3000/
-
+------
+### TROUBLESHOOTING HELP LINKS
+http://stackoverflow.com/questions/34395030/angular2-cant-import-ng2-bootstrap
