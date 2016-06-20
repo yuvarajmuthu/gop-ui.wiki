@@ -17,6 +17,9 @@ npm install
 ------------------------
 ### Install ng2-bootstrap libraries
 1) npm install --save ng2-bootstrap
+
+### Install angular2-google-maps
+1) npm install --save angular2-google-maps
 ----------
 
 ### Install Sublime editor
