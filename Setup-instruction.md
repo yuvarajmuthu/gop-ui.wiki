@@ -1,5 +1,6 @@
 ### Install Git
 1)download and install
+
 https://desktop.github.com/
 OR
 https://git-scm.com/download/win
@@ -8,6 +9,7 @@ Once its installed, from command prompt should able to do
 git --version
 ------------------------
 ### Install npm package manager
+
 https://docs.npmjs.com/getting-started/installing-node
 For windows system, get it from here
 https://nodejs.org/en/
@@ -17,8 +19,8 @@ https://nodejs.org/en/
 
 
 ### Install Sublime editor
-1)Download and install from
 
+1)Download and install from
 
 http://www.sublimetext.com/
 
@@ -34,16 +36,21 @@ https://github.com/Microsoft/TypeScript-Sublime-Plugin
 File -> Open folder -> Select root folder of this project from the source folder
 
 ------
+###Run the App
+
 ###install project dependencies
+
 from project location in the command prompt, install all the dependent js libraries 
 npm install
 
 ###Start the application
+
 1)start the server
 npm start
 
 2)launch 
 http://localhost:3000/
+
 ------
 ### TROUBLESHOOTING HELP LINKS
 http://stackoverflow.com/questions/34395030/angular2-cant-import-ng2-bootstrap
