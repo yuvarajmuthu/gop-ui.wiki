@@ -32,10 +32,12 @@ git clone --depth 1 https://github.com/Microsoft/TypeScript-Sublime-Plugin.git T
 reference:
 https://github.com/Microsoft/TypeScript-Sublime-Plugin
 ----------------------
+
 ### Open the project in Sublime
 File -> Open folder -> Select root folder of this project from the source folder
 
 ------
+
 ###Run the App
 
 ###install project dependencies
