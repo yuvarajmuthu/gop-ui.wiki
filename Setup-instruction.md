@@ -37,8 +37,7 @@ https://github.com/Microsoft/TypeScript-Sublime-Plugin
 File -> Open folder -> Select root folder of this project from the source folder
 
 ------
-
-###Run the App
+### Run the App
 
 ###install project dependencies
 
