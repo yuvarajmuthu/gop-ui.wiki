@@ -42,6 +42,7 @@ File -> Open folder -> Select root folder of this project from the source folder
 ###install project dependencies
 
 from project location in the command prompt, install all the dependent js libraries 
+
 npm install
 
 ###Start the application
